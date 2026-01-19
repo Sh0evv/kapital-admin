@@ -1,0 +1,105 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "SuperAdmin",
+      "password": "123456"
+    }
+  ],
+  "news": [
+    {
+      "id": "1",
+      "title": "Title 1",
+      "desc": "Egestas elit dui scelerisque ut eu purus aliquam vitae habitasse.",
+      "date": "16.06.2015",
+      "status": true,
+      "img": "/img.jpg"
+    },
+    {
+      "status": false,
+      "id": "4"
+    },
+    {
+      "id": "5",
+      "title": "Title 1",
+      "desc": "Egestas elit dui scelerisque ut eu purus aliquam vitae habitasse.",
+      "date": "16.06.2015",
+      "status": true,
+      "img": "/img.jpg"
+    }
+  ],
+  "vacancies": [
+    {
+      "id": "1",
+      "title": "Торговый представитель",
+      "city": "Душанбе",
+      "experience": "Опыт от 1 года",
+      "desc": "Супервайзер отдела продаж, Душанбе и РРП1. Мы — развивающийся производитель туалетного и хозяйственного мыла."
+    },
+    {
+      "id": "5",
+      "title": "Торговый представитель",
+      "city": "Душанбе",
+      "experience": "Опыт не нужен",
+      "desc": "Полный рабочий день. Крупнейшая дистрибуционная компания."
+    }
+  ],
+  "applications": [
+    {
+      "id": "1",
+      "fullName": "Аличон Забири",
+      "phone": "88888 0101",
+      "email": "example@gmail.com",
+      "company": "Капитал-Т",
+      "date": "01.06.2004"
+    },
+    {
+      "id": "2",
+      "fullName": "Мухаммад Фозилов",
+      "phone": "00011 2233",
+      "email": "example@gmail.com",
+      "company": "Яндекс",
+      "date": "16.06.2009"
+    },
+    {
+      "id": "3",
+      "fullName": "Мирзоев Юсуф",
+      "phone": "99999 0101",
+      "email": "example@gmail.com",
+      "company": "Тритон",
+      "date": "19.06.2015"
+    },
+    {
+      "id": "4",
+      "fullName": "Довуд Шафозода",
+      "phone": "88338 0000",
+      "email": "example@gmail.com",
+      "company": "Лукойл",
+      "date": "07.07.2009"
+    },
+    {
+      "id": "5",
+      "fullName": "Рачабзода Юсуф",
+      "phone": "11111 31 31",
+      "email": "example@gmail.com",
+      "company": "Хучанд Палата",
+      "date": "02.12.2003"
+    },
+    {
+      "id": "6",
+      "fullName": "Шарифзода Мусаввир",
+      "phone": "89900 32 14",
+      "email": "example@gmail.com",
+      "company": "Авиасйлс",
+      "date": "16.06.2015"
+    },
+    {
+      "id": "7",
+      "fullName": "Мухаммад Усмонов",
+      "phone": "77777 0101",
+      "email": "example@gmail.com",
+      "company": "Барбершоп",
+      "date": "27.11.2005"
+    }
+  ]
+}
